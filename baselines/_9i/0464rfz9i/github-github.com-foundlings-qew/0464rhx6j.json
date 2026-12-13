@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Where\n\nqew pr merge ledger preflight (closes/remains overlap check)\n\n## Problem\n\nfoundlings #9867 is merged but still declares remains 045q8ezga; #10385 declares closes 045q8ezga, and qew pr merge 10385 --check --ledger-only refuses because it treats the merged #9867 as an unfinished slice. A merged PR's remains is history, not an open claim.\n\n## Fix\n\nExclude merged (and closed) PRs from the closes/remains overlap check, or drop a PR's remains links when it lands.\n\n## Done when\n\nA test shows a merged PR declaring remains X does not block an open PR declaring closes X; two open PRs both closing X still refuse.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "A merged PR's remains declaration blocks a later PR's closes for the same item",
+    "type": ""
+  },
+  "synced_at": "2026-12-13T03:20:27Z",
+  "synced_event": "0464rg041",
+  "synced_hash": "ef9dda6a9f7a00f0"
+}
