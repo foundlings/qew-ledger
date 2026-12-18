@@ -5,7 +5,7 @@
       "sha": "6f7b5cb87065d97e"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -17,11 +17,11 @@
       "7828150602"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "A ledger write holds the lock for minutes on a large ledger: the commit snapshots the whole working copy under the lock",
     "type": ""
   },
-  "synced_at": "2026-12-18T02:29:12Z",
-  "synced_event": "046esn851",
-  "synced_hash": "c81674e3e8b8b509"
+  "synced_at": "2026-12-18T02:50:02Z",
+  "synced_event": "046esni85",
+  "synced_hash": "0a89ad96afffa46f"
 }

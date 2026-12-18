@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "## Where\n\nsrc/qew/cmd_pr.py pr merge, the forge merge call (forge.Forge merge_pull_request), GitHub merge API sha field\n\n## Problem\n\nqew pr merge N gates the head it fetched at the start, then merges the forge's CURRENT head, so a push made during the gate merges unchecked code; foundlings #7694 did exactly that (reported by macos-foundlings, ledger item 044st890z there).\n\n## Done when\n\nThe forge merge is given the gate-checked head sha (GitHub merge API sha field; the other forges' equivalent where they have one) and a moved head is refused with a message naming both shas, nothing merged; a walk over the fake forge pushes during the gate and pins the refusal; a forge without a sha parameter re-reads the head just before merging and refuses on a difference.",
-    "comments": [],
+    "comments": [
+      "7828470669"
+    ],
     "labels": [],
     "open": true,
     "title": "pr merge gates the head it fetched first, then merges the forge's current head: pin the checked sha",
     "type": ""
   },
-  "synced_at": "2026-12-18T02:38:53Z",
-  "synced_event": "046es3zei",
-  "synced_hash": "d925c7db224f6b59"
+  "synced_at": "2026-12-18T02:50:02Z",
+  "synced_event": "046esocek",
+  "synced_hash": "6dae743df5b082be"
 }
