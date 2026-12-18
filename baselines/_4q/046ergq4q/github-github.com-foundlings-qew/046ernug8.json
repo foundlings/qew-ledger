@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "## Where\n\nsrc/qew/ledger_repo.py LedgerRepo.commit (jj commit), src/qew/replication.py _lock\n\n## Problem\n\nOn the foundlings ledger (about 29k items, a 1.5 GB .jj) one 'qew evidence' held the ledger lock for over 8 minutes; its child 'jj commit' alone ran over 47 s, and a concurrent 'qew pr merge' exited 3 after a 600 s lock wait with the forge merge already done. Six agents recording evidence, comments and pr ready each wait minutes. Reported by macos-foundlings, 2026-12-18 about 01:50Z.\n\n## Done when\n\nA trace of one evidence write on a clone of the foundlings ledger names the slow phase; after the fix the lock hold is bounded by the append plus a commit that does not snapshot the whole working copy; a walk pins that concurrent writers do not queue behind each other's snapshot.",
-    "comments": [],
+    "comments": [
+      "7828091457"
+    ],
     "labels": [],
     "open": true,
     "title": "A ledger write holds the lock for minutes on a large ledger: the commit snapshots the whole working copy under the lock",
     "type": ""
   },
-  "synced_at": "2026-12-18T02:26:42Z",
-  "synced_event": "046ergrcr",
-  "synced_hash": "52a4b45ee6c8a48e"
+  "synced_at": "2026-12-18T02:29:12Z",
+  "synced_event": "046erkuhb",
+  "synced_hash": "c81674e3e8b8b509"
 }
