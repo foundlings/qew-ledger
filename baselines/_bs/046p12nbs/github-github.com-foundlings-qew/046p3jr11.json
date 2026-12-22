@@ -1,4 +1,5 @@
 {
+  "cmap": {},
   "column": "Ready",
   "linked": [],
   "priority": "P2",
@@ -6,13 +7,15 @@
     "assignee": "",
     "assignees": [],
     "body": "## Where\n\nsrc/qew/cmd_pr_link.py, cmd_evidence\n\n## Problem\n\nA merge gate that links eight PRs runs eight qew pr link calls, each a lock, commit and push (macos-foundlings 2026-12-22).\n\n## Fix\n\npr link accepts several --related/--closes/--remains in one call (and several PR numbers), evidence accepts several items, each as one commit.\n\n## Done when\n\none call links N declarations and leaves one ledger commit",
-    "comments": [],
+    "comments": [
+      "7961319206"
+    ],
     "labels": [],
     "open": true,
     "title": "Several pr link or evidence changes cannot be written in one commit",
     "type": ""
   },
-  "synced_at": "2026-12-22T16:54:29Z",
-  "synced_event": "046p12ob9",
-  "synced_hash": "64409fb96815ae5c"
+  "synced_at": "2026-12-22T17:43:42Z",
+  "synced_event": "046p3jo0b",
+  "synced_hash": "710c64d5c2805eab"
 }
