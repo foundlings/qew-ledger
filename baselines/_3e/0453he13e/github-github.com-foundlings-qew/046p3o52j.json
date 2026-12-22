@@ -21,7 +21,7 @@
       "sha": "18ddec0e3dd5d9e7"
     }
   },
-  "column": "In review",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -37,11 +37,11 @@
       "7168438917"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "qew pr links, link and merge: a PR number exists on several targets and cannot be disambiguated",
     "type": ""
   },
-  "synced_at": "2026-11-25T10:37:11Z",
-  "synced_event": "0454m8r1e",
-  "synced_hash": "5a6ba8b0d28f3fbd"
+  "synced_at": "2026-12-22T17:45:35Z",
+  "synced_event": "046p3mtcm",
+  "synced_hash": "9bd1fbbc333051c8"
 }
