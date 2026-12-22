@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -11,11 +11,11 @@
       "7961245155"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "The ledger's prs directory is not an owned directory: qew never recovers PR event files a command left uncommitted",
     "type": ""
   },
-  "synced_at": "2026-12-22T17:41:26Z",
-  "synced_event": "046p3fwc8",
-  "synced_hash": ""
+  "synced_at": "2026-12-22T17:42:57Z",
+  "synced_event": "046p3gj1u",
+  "synced_hash": "377552ed5a6fc01a"
 }

@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "Done",
   "linked": [],
   "priority": "P1",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "## Where\n\nsrc/qew/replication.py _session, ledger_repo.fetch_merge\n\n## Problem\n\nA writing command runs fetch_merge (jj git fetch / git fetch to the ledger remote) while holding the write lock, so each create or evidence holds the lock for the whole fetch. With seven sessions writing, a waiting call takes minutes (macos-foundlings report 2026-12-22: lock held 20 to 30 s per write).\n\n## Fix\n\nFetch before taking the write lock (under the remote lock only), then merge locally under the write lock; the push stays outside the write lock and skips when another process already pushed every commit.\n\n## Done when\n\na walk shows a slow fetch does not hold the write lock (a second writer commits while the first fetches), and a push that finds nothing unpushed makes no network call",
-    "comments": [],
+    "comments": [
+      "7961273088"
+    ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "A write holds the ledger lock across the network fetch; the fleet's writes queue for minutes",
     "type": ""
   },
-  "synced_at": "2026-12-22T16:52:44Z",
-  "synced_event": "046p12eg6",
-  "synced_hash": "309ac4896b02cdd9"
+  "synced_at": "2026-12-22T17:42:57Z",
+  "synced_event": "046p3hg8k",
+  "synced_hash": "94c3d839a191f341"
 }
