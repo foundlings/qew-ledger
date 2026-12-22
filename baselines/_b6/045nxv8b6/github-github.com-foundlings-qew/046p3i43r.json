@@ -12,7 +12,9 @@
     "assignee": "",
     "assignees": [],
     "body": "## Where\n\nqew pr union / qew pr merge (multi-PR merge)\n\n## Problem\n\nqew pr union pushes the union onto the lead PR's own branch, and qew pr merge requires one head that contains all the others. A union therefore overwrites or sideways-moves the lead PR's branch (history rewrite on a pushed change), forces a rebuild whenever any member head moves, and has already caused overwrite accidents on lead branches. Wanted: build the union on a throwaway bookmark (union-<id>) and merge a set of PR heads through it while recording each PR's own head and declared items, leaving the lead branch untouched and detecting a moved member head before the gate starts.\n\n## Done when\n\nqew pr union --bookmark union-X pushes only that bookmark; qew pr merge N M ... accepts the union head from the bookmark, checks every listed PR head is an ancestor, merges and lands each PR with its own change ids as evidence, and leaves every PR branch unmodified.",
-    "comments": [],
+    "comments": [
+      "7960568709"
+    ],
     "labels": [],
     "open": true,
     "title": "pr union and pr merge cannot merge a union of heads without rewriting the lead PR's branch",
