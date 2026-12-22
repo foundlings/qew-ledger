@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -11,11 +11,11 @@
       "7961289423"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "A jj operation split (sibling of the working copy's operation) exits every ledger command 3 until repaired by hand",
     "type": ""
   },
-  "synced_at": "2026-12-22T17:42:57Z",
-  "synced_event": "046p3i3aa",
-  "synced_hash": ""
+  "synced_at": "2026-12-22T17:43:12Z",
+  "synced_event": "046p3io7u",
+  "synced_hash": "333fac992876fe70"
 }
