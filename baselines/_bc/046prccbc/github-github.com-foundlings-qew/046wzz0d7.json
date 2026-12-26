@@ -3,6 +3,10 @@
     "7981615626": {
       "ledger": "046q4ss1t",
       "sha": "4303b94360683368"
+    },
+    "8096966039": {
+      "ledger": "046wzz6gz",
+      "sha": "47814e9a45e91920"
     }
   },
   "column": "In progress",
@@ -22,6 +26,6 @@
     "type": ""
   },
   "synced_at": "2026-12-26T15:46:58Z",
-  "synced_event": "046wzyxbi",
+  "synced_event": "046wzz6gz",
   "synced_hash": "13dd90e770155b0d"
 }
