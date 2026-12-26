@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-26T15:47:57Z", "author": "887", "text": "Decision (owner delegated the call to the builder, 2026-12-26): not building now. evidence --manifest and pr link --manifest already reduce a 26-PR union's bookkeeping to about 3 writes, and the requester will send a trace if one is slow (YAGNI). Reopen with that trace.", "type": "commented"}
