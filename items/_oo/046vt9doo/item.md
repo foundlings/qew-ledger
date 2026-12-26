@@ -8,6 +8,7 @@ fields: {"plan":"agent-acceptance","scope":"finishable","step":"A3"}
 owner: 
 priority: 2
 created: 2026-12-26T01:35:28Z
+evidence: pqtpptyulputnmxvxtwplsyqswzyqtst xuvzyrwvtmlkxyrskulqoxswxvlmrymx nyylymrrkyskoxzxpporvmwonlqrquum
 ---
 ## Problem
 
