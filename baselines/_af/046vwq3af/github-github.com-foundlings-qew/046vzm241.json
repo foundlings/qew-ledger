@@ -9,7 +9,7 @@
       "sha": "94d277d2a89f431b"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -18,14 +18,15 @@
     "body": "## Where\n\nQew package, specs, local installation, GitHub release and requested tmux handoff. Other ledgers keep their settings.\n\n## Problem\n\nPublish the verified planning and maintenance changes for use across sessions.\n\n## Done when\n\nRun all tests, land through Qew, verify the released tag and user installation at 7.3.0, then send the process and compatibility guidance to macos-foundlings in session 0.",
     "comments": [
       "8083647542",
-      "8083717512"
+      "8083717512",
+      "8083777460"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Release Qew 7.3.0 and brief macos-foundlings",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:34:56Z",
-  "synced_event": "046vzk94u",
-  "synced_hash": "06ed32eb62a9e95c"
+  "synced_at": "2026-12-26T03:44:49Z",
+  "synced_event": "046vzku9e",
+  "synced_hash": "4c5e99042db02ba1"
 }
