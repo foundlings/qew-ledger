@@ -1,0 +1,25 @@
+{
+  "cmap": {
+    "8083633021": {
+      "ledger": "046vynq21",
+      "sha": "83fab689230ea7d8"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "parent_number": 766,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Problem\n\nA checklist can look complete without changing how an agent works.\n\n## Boundary\n\nFive offline scenarios in the plan. No production rollout.\n\n## Done when\n\nPublish one table with expected vs observed outcomes, commands and change IDs for all five. Run the full gate. Record failures as separate items and give a go or hold recommendation even on failure.\n\nSee docs/plans/agent-acceptance.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Run the five acceptance scenarios with a fresh session",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T03:35:51Z",
+  "synced_event": "046vynq21",
+  "synced_hash": "29c9190cf50df2c5"
+}

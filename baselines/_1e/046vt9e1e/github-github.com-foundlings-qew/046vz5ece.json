@@ -1,0 +1,25 @@
+{
+  "cmap": {
+    "8083629574": {
+      "ledger": "046vyez6e",
+      "sha": "c80cdd3220c01ee3"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "parent_number": 766,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Problem\n\nA resumed agent needs to see remaining checks and distinguish a discovery from a blocker.\n\n## Boundary\n\nUse existing show, triage, plan status, progress and session context. No scheduler, automatic releases or general task scoring.\n\n## Done when\n\nA fresh agent sees the current revision, missing result and next action. Unrelated discovery leaves readiness and scope unchanged. Body text stays out of hooks, prime fits 4096 bytes and hook fits 2000.\n\nSee docs/plans/agent-acceptance.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Give the next session a bounded handoff",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T03:35:39Z",
+  "synced_event": "046vyez6e",
+  "synced_hash": "b9b97b9f4076a9f5"
+}
