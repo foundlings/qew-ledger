@@ -11,6 +11,10 @@
     "8083611964": {
       "ledger": "046vynv4k",
       "sha": "191f3d2b81ed7265"
+    },
+    "8083667611": {
+      "ledger": "046vz8w4m",
+      "sha": "51a69a6a5e636558"
     }
   },
   "column": "In review",
@@ -32,6 +36,6 @@
     "type": ""
   },
   "synced_at": "2026-12-26T03:37:35Z",
-  "synced_event": "046vz65aa",
+  "synced_event": "046vz8w4m",
   "synced_hash": "063146619e76f904"
 }
