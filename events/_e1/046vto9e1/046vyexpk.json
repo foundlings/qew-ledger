@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-26T03:20:46Z", "key": "verification-730-O", "provenance": "import", "text": "Observed on the release branch. Direct unmirrored offline release works and retry is idempotent. Mirrored parents, uncertain posts and competing claims stay under arbitration. Changes qoqolsoq vkvqukku.", "type": "commented"}

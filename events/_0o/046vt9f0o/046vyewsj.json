@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-26T03:20:46Z", "key": "verification-730-R6", "provenance": "import", "text": "Observed on the release branch. Mixed explicit and allocated IDs, forward references and missing discovery references exercised in command tests. Changes rzxzrpuq nxnxovts.", "type": "commented"}

@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-26T03:20:46Z", "key": "verification-730-F", "provenance": "import", "text": "Observed on the release branch. Ledger construction no longer imports item mutations. The startup and command tests cover the split, including auto_commit false. Changes wnpurxno kmmkmrkx.", "type": "commented"}

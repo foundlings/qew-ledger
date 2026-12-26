@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-26T03:20:46Z", "key": "verification-730-R2", "provenance": "import", "text": "Observed on the release branch. Both schema 7 and 9 refused a truncated first event on retry and preview. The diagnostic named the damaged event file. Changes wnszkppr lvuytsvk.", "type": "commented"}

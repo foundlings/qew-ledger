@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-26T03:20:46Z", "key": "verification-730-R11", "provenance": "import", "text": "Observed on the release branch. In five paired reruns, the 32-item median fell from 2.190 to 0.827 seconds at the same 32 reads. The one-item path made one request without a worker pool. Changes mqxmyuyx xnnrmzor.", "type": "commented"}

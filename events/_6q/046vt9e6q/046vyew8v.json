@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-26T03:20:46Z", "key": "verification-730-R1", "provenance": "import", "text": "Observed on the release branch. Injecting a 503 on the scoped GET now exits 1. The remote edit survived and the fake recorded a single GET, zero writes. Changes tkxqmmvm vorqmprz.", "type": "commented"}
