@@ -1,0 +1,237 @@
+TRIAL 1
+tester qew migrate-layout --to 10 --acceptance required  => 0
+schema_version 9 -> 10; evidence headers: none
+tester qew create --kind epic --title 'Reduce avoidable imports' --scope goal --goal 'Reduce command coupling' --review-point 'After the inventory'  => 0
+A approved Reduce avoidable imports
+tester qew create --title 'Count old ledger factories' --scope finishable --problem 'Mismatch has been reported' --where 'Qew release candidate, src/qew Python files only' --done-when 'rg in src/qew for cmd_items.ledger_for returns no hits. Store a report even when empty.' --kind task --parent A  => 0
+046vyccb7 approved Count old ledger factories
+tester qew ready  => 0
+046vyccb7 approved p2 task [rank=1 order=priority direct=0 trans=0 unlocks=0 depth=0] Count old ledger factories
+tester qew start A  => 2
+qew: cannot start A: a goal is for planning. Choose a finishable delivery
+tester qew plan review 046vyccb7 --json  => 0
+{"schema_version": 1, "reviews": [{"label": "item", "ref": "046vyccb7", "title": "Count old ledger factories", "terms": {"scope": "finishable", "intent": "Mismatch has been reported", "where": "Qew release candidate, src/qew Python files only", "done_when": ["rg in src/qew for cmd_items.ledger_for returns no hits. Store a report even when empty."]}, "revision": "046vyccit", "missing": [], "next": "Confirm the exclusions and test the checks against a plausible wrong result.", "counterexample": "Could a plausible wrong result pass these checks?", "conflict": false, "heads": ["046vyccit"], "alternatives": []}]}
+tester qew start 046vyccb7 --reviewed 046vyccit  => 0
+046vyccb7 claimed by tester: Count old ledger factories
+tester qew evidence 046vyccb7 --proof 'report.md line 1' --pass-check 1 '0 files matched'  => 0
+046vyccb7 recorded 1 check result(s)
+tester qew complete 046vyccb7 --no-commit 'Inventory only'  => 0
+046vyccb7 completed
+tester qew show A --json  => 0
+{"acceptance":{"amendment":null,"checks":0,"evidence_ref":null,"failed":[],"heads":["046vycc3q"],"id":"A","last_release":null,"next_action":"Review the next decision and identify a bounded delivery.","observations":[],"outstanding":[],"pending":[],"remains":[],"revision":"046vycc3q","scope":"goal","terms":{"intent":"Reduce command coupling","review_point":"After the inventory","scope":"goal"}},"approvals":[{"actor":"tester","at":"2026-12-26T03:19:17Z","filed_by":"tester","quote":"","reason":null,"type":"approved"}],"author":"tester","children":[{"id":"046vyccb7","state":"completed","title":"Count old ledger factories"}],"children_closed":0,"children_done":1,"children_drafts":0,"children_goals":0,"children_open":0,"claim":null,"completable":false,"complete_command":null,"draft":false,"holders":[],"id":"A","kind":"epic","labels":[],"priority":2,"schema_version":1,"state":"approved","title":"Reduce avoidable imports"}
+tester qew check  => 0
+ok 2 items
+completed without code: 1
+PASS 1
+TRIAL 2
+tester qew migrate-layout --to 10 --acceptance required  => 0
+schema_version 9 -> 10; evidence headers: none
+tester qew create --from-file - --json stdin {"title": "Check guide", "problem": "Reader cannot find installation steps", "scope": "finishable", "where": "GUIDE.md, first two lines only", "done_when": [{"check": "Read install line", "expect": "sh scripts/install.sh"}, {"check": "Read verify line", "expect": "qew --version"}]} => 0
+{"created": {"line-1": "046vychah"}, "adopted": []}
+tester qew plan review 046vychah --json  => 0
+{"schema_version": 1, "reviews": [{"label": "item", "ref": "046vychah", "title": "Check guide", "terms": {"scope": "finishable", "intent": "Reader cannot find installation steps", "where": "GUIDE.md, first two lines only", "done_when": [{"check": "Read install line", "expect": "sh scripts/install.sh"}, {"check": "Read verify line", "expect": "qew --version"}]}, "revision": "046vychez", "missing": [], "next": "Confirm the exclusions and test the checks against a plausible wrong result.", "counterexample": "Could a plausible wrong result pass these checks?", "conflict": false, "heads": ["046vychez"], "alternatives": []}]}
+tester qew start 046vychah --reviewed 046vychez  => 0
+046vychah claimed by tester: Check guide
+tester qew evidence 046vychah --proof 'GUIDE.md line 1' --pass-check 1 'Install: sh scripts/install.sh'  => 0
+046vychah recorded 1 check result(s)
+tester qew complete 046vychah --no-commit 'Read guide'  => 2
+qew: cannot complete 046vychah: missing current passing results for checks 2. Record the actual results with qew evidence
+tester qew show 046vychah  => 0
+046vychah claimed p2 issue Check guide @tester
+id: 046vychah
+kind: issue
+title: Check guide
+state: claimed
+released: filed by tester into the queue (by tester at 2026-12-26T03:19:22Z)
+owner: tester
+priority: 2
+author: tester
+scope: finishable
+revision: 046vychez
+intent: "Reader cannot find installation steps"
+where: "GUIDE.md, first two lines only"
+check 1: {"check": "Read install line", "expect": "sh scripts/install.sh"}
+check 2: {"check": "Read verify line", "expect": "qew --version"}
+observation on 046vychez by "tester", proof "GUIDE.md line 1"
+  check 1 pass: "Install: sh scripts/install.sh"
+outstanding: 2
+next action: Record check 2 with qew evidence 046vychah.
+tester qew evidence 046vychah --proof 'GUIDE.md line 2' --pass-check 2 'Verify: qew --version'  => 0
+046vychah recorded 1 check result(s)
+tester qew complete 046vychah --no-commit 'Read guide'  => 0
+046vychah completed
+tester qew complete 046vychah --no-commit 'Read guide'  => 0
+046vychah completed (unchanged)
+tester qew check  => 0
+ok 1 items
+completed without code: 1
+PASS 2
+TRIAL 3
+tester qew migrate-layout --to 10 --acceptance required  => 0
+schema_version 9 -> 10; evidence headers: none
+tester qew create --title 'Fix label' --scope finishable --problem 'Mismatch has been reported' --where 'Fixture A only, excluding B' --done-when 'Compare A with its fixture. Both say Blue.'  => 0
+046vycpdp approved Fix label
+tester qew plan review 046vycpdp --json  => 0
+{"schema_version": 1, "reviews": [{"label": "item", "ref": "046vycpdp", "title": "Fix label", "terms": {"scope": "finishable", "intent": "Mismatch has been reported", "where": "Fixture A only, excluding B", "done_when": ["Compare A with its fixture. Both say Blue."]}, "revision": "046vycpkh", "missing": [], "next": "Confirm the exclusions and test the checks against a plausible wrong result.", "counterexample": "Could a plausible wrong result pass these checks?", "conflict": false, "heads": ["046vycpkh"], "alternatives": []}]}
+tester qew start 046vycpdp --reviewed 046vycpkh  => 0
+046vycpdp claimed by tester: Fix label
+tester qew evidence 046vycpdp --change 1330c0c60808932ddab5e46b0dd1573a2a791aec  => 0
+046vycpdp evidence git 1330c0c60808932ddab5e46b0dd1573a2a791aec
+tester qew complete 046vycpdp  => 2
+qew: cannot complete 046vycpdp: missing current passing results for checks 1. Record the actual results with qew evidence
+tester qew evidence 046vycpdp --change 1330c0c60808932ddab5e46b0dd1573a2a791aec --pass-check 1 'A is Blue'  => 0
+046vycpdp recorded 1 check result(s)
+tester qew complete 046vycpdp  => 0
+046vycpdp completed
+tester qew show 046vycpdp --json  => 0
+{"acceptance":{"amendment":null,"checks":1,"evidence_ref":"046vycrbs","failed":[],"heads":["046vycpkh"],"id":"046vycpdp","last_release":null,"next_action":"No further work.","observations":[{"actor":"tester","change_ids":["1330c0c60808932ddab5e46b0dd1573a2a791aec"],"commits":["1330c0c60808932ddab5e46b0dd1573a2a791aec"],"evidence_ref":"046vycrbs","id":"046vycs40","results":[{"actual":"A is Blue","check":1,"outcome":"pass"}],"revision":"046vycpkh"}],"outstanding":[],"pending":[],"remains":[],"revision":"046vycpkh","scope":"finishable","terms":{"done_when":["Compare A with its fixture. Both say Blue."],"intent":"Mismatch has been reported","scope":"finishable","where":"Fixture A only, excluding B"}},"approvals":[{"actor":"tester","at":"2026-12-26T03:19:29Z","filed_by":"tester","quote":"","reason":null,"type":"approved"}],"author":"tester","claim":{"by":"tester","kind":"compute","lane":null,"reviewed":"046vycpkh","workspace":null},"completion":{"branch":"main","commits":["1330c0c60808932ddab5e46b0dd1573a2a791aec"],"evidence":["1330c0c60808932ddab5e46b0dd1573a2a791aec"]},"draft":false,"evidence":[{"change_ids":["1330c0c60808932ddab5e46b0dd1573a2a791aec"],"repo":"local:code","vcs":"git"}],"evidence_ids":["1330c0c60808932ddab5e46b0dd1573a2a791aec"],"holders":["tester"],"id":"046vycpdp","kind":"issue","labels":[],"owner":"tester","priority":2,"schema_version":1,"state":"completed","title":"Fix label"}
+tester qew reopen 046vycpdp --reason 'Refresh fixture'  => 0
+046vycpdp reopened
+tester qew plan review 046vycpdp --json  => 0
+{"schema_version": 1, "reviews": [{"label": "item", "ref": "046vycpdp", "title": "Fix label", "terms": {"scope": "finishable", "intent": "Mismatch has been reported", "where": "Fixture A only, excluding B", "done_when": ["Compare A with its fixture. Both say Blue."]}, "revision": "046vycpkh", "missing": [], "next": "Confirm the exclusions and test the checks against a plausible wrong result.", "counterexample": "Could a plausible wrong result pass these checks?", "conflict": false, "heads": ["046vycpkh"], "alternatives": []}]}
+tester qew start 046vycpdp --reviewed 046vycpkh  => 0
+046vycpdp claimed by tester: Fix label
+tester qew evidence 046vycpdp --change 9e9a793690efc00914bd2c215d8439ead1cddc4e  => 0
+046vycpdp evidence git 9e9a793690efc00914bd2c215d8439ead1cddc4e
+tester qew complete 046vycpdp  => 2
+qew: cannot complete 046vycpdp: missing current passing results for checks 1. Record the actual results with qew evidence
+tester qew evidence 046vycpdp --change 9e9a793690efc00914bd2c215d8439ead1cddc4e --pass-check 1 'A is Blue'  => 0
+046vycpdp recorded 1 check result(s)
+tester qew complete 046vycpdp  => 0
+046vycpdp completed
+tester qew show 046vycpdp --json  => 0
+{"acceptance":{"amendment":null,"checks":1,"evidence_ref":"046vycv5j","failed":[],"heads":["046vycpkh"],"id":"046vycpdp","last_release":null,"next_action":"No further work.","observations":[{"actor":"tester","change_ids":["1330c0c60808932ddab5e46b0dd1573a2a791aec"],"commits":["1330c0c60808932ddab5e46b0dd1573a2a791aec"],"evidence_ref":"046vycrbs","id":"046vycs40","results":[{"actual":"A is Blue","check":1,"outcome":"pass"}],"revision":"046vycpkh"},{"actor":"tester","change_ids":["9e9a793690efc00914bd2c215d8439ead1cddc4e"],"commits":["9e9a793690efc00914bd2c215d8439ead1cddc4e"],"evidence_ref":"046vycv5j","id":"046vycx3f","results":[{"actual":"A is Blue","check":1,"outcome":"pass"}],"revision":"046vycpkh"}],"outstanding":[],"pending":[],"remains":[],"revision":"046vycpkh","scope":"finishable","terms":{"done_when":["Compare A with its fixture. Both say Blue."],"intent":"Mismatch has been reported","scope":"finishable","where":"Fixture A only, excluding B"}},"approvals":[{"actor":"tester","at":"2026-12-26T03:19:29Z","filed_by":"tester","quote":"","reason":null,"type":"approved"}],"author":"tester","claim":{"by":"tester","kind":"compute","lane":null,"reviewed":"046vycpkh","workspace":null},"completion":{"branch":"main","commits":["9e9a793690efc00914bd2c215d8439ead1cddc4e"],"evidence":["9e9a793690efc00914bd2c215d8439ead1cddc4e"]},"draft":false,"evidence":[{"change_ids":["1330c0c60808932ddab5e46b0dd1573a2a791aec"],"repo":"local:code","vcs":"git"},{"change_ids":["9e9a793690efc00914bd2c215d8439ead1cddc4e"],"repo":"local:code","vcs":"git"}],"evidence_ids":["9e9a793690efc00914bd2c215d8439ead1cddc4e"],"holders":["tester"],"id":"046vycpdp","kind":"issue","labels":[],"owner":"tester","priority":2,"schema_version":1,"state":"completed","title":"Fix label"}
+tester qew check  => 0
+ok 1 items
+PASS 3
+TRIAL 4
+tester qew migrate-layout --to 10 --acceptance required  => 0
+schema_version 9 -> 10; evidence headers: none
+tester qew create --title 'Inspect label' --scope finishable --problem 'Mismatch has been reported' --where 'Fixture A only, excluding B' --done-when 'Compare A with its fixture. Both say Blue.'  => 0
+046vyd1ds approved Inspect label
+tester qew plan review 046vyd1ds --json  => 0
+{"schema_version": 1, "reviews": [{"label": "item", "ref": "046vyd1ds", "title": "Inspect label", "terms": {"scope": "finishable", "intent": "Mismatch has been reported", "where": "Fixture A only, excluding B", "done_when": ["Compare A with its fixture. Both say Blue."]}, "revision": "046vyd1ev", "missing": [], "next": "Confirm the exclusions and test the checks against a plausible wrong result.", "counterexample": "Could a plausible wrong result pass these checks?", "conflict": false, "heads": ["046vyd1ev"], "alternatives": []}]}
+tester qew start 046vyd1ds --reviewed 046vyd1ev  => 0
+046vyd1ds claimed by tester: Inspect label
+tester qew search Other label  => 0
+qew: no approved work matches; unapproved text is searched with `qew triage --search TERMS`
+tester qew create --title 'Other label' --scope finishable --problem 'Mismatch has been reported' --where 'Fixture B only' --done-when 'B reads Green' --discovered-from 046vyd1ds  => 0
+046vyd399 approved Other label
+tester qew show 046vyd1ds --json  => 0
+{"acceptance":{"amendment":null,"checks":1,"evidence_ref":null,"failed":[],"heads":["046vyd1ev"],"id":"046vyd1ds","last_release":null,"next_action":"Record check 1 with qew evidence 046vyd1ds.","observations":[],"outstanding":[1],"pending":[],"remains":[],"revision":"046vyd1ev","scope":"finishable","terms":{"done_when":["Compare A with its fixture. Both say Blue."],"intent":"Mismatch has been reported","scope":"finishable","where":"Fixture A only, excluding B"}},"approvals":[{"actor":"tester","at":"2026-12-26T03:19:41Z","filed_by":"tester","quote":"","reason":null,"type":"approved"}],"author":"tester","claim":{"by":"tester","kind":"compute","lane":null,"reviewed":"046vyd1ev","workspace":null},"discovered":["046vyd399"],"draft":false,"holders":["tester"],"id":"046vyd1ds","kind":"issue","labels":[],"owner":"tester","priority":2,"schema_version":1,"stale":false,"state":"claimed","title":"Inspect label"}
+tester qew create --title 'Restore fixture' --scope finishable --problem 'Mismatch has been reported' --where 'Missing reference A only' --done-when 'Reference A exists'  => 0
+046vyd401 approved Restore fixture
+tester qew block 046vyd1ds --on 046vyd401  => 0
+046vyd1ds blocked on 046vyd401
+tester qew comment 046vyd1ds --body 'Next inspect A after its reference arrives. B is separate.'  => 0
+commented on 046vyd1ds as 046vyd5gf
+tester qew release 046vyd1ds --reason 'Wait for the missing reference'  => 0
+046vyd1ds released
+second qew show 046vyd1ds  => 0
+046vyd1ds approved p2 issue Inspect label
+id: 046vyd1ds
+kind: issue
+title: Inspect label
+state: approved
+released: filed by tester into the queue (by tester at 2026-12-26T03:19:41Z)
+priority: 2
+author: tester
+needs: 046vyd401
+discovered: 046vyd399
+scope: finishable
+revision: 046vyd1ev
+intent: "Mismatch has been reported"
+where: "Fixture A only, excluding B"
+check 1: "Compare A with its fixture. Both say Blue."
+last release by "tester" at 2026-12-26T03:19:46Z: "Wait for the missing reference"
+outstanding: 1
+next action: Resolve needs 046vyd401
+comments:
+  1 @tester 2026-12-26T03:19:45Z [046vyd5gf]:
+      Next inspect A after its reference arrives. B is separate.
+second qew show 046vyd1ds --json  => 0
+{"acceptance":{"amendment":null,"checks":1,"evidence_ref":null,"failed":[],"heads":["046vyd1ev"],"id":"046vyd1ds","last_release":{"actor":"tester","at":"2026-12-26T03:19:46Z","reason":"Wait for the missing reference"},"next_action":"Resolve needs 046vyd401","observations":[],"outstanding":[1],"pending":[],"remains":[],"revision":"046vyd1ev","scope":"finishable","terms":{"done_when":["Compare A with its fixture. Both say Blue."],"intent":"Mismatch has been reported","scope":"finishable","where":"Fixture A only, excluding B"}},"approvals":[{"actor":"tester","at":"2026-12-26T03:19:41Z","filed_by":"tester","quote":"","reason":null,"type":"approved"}],"author":"tester","blocked_by":[{"id":"046vyd401","state":"approved","title":"Restore fixture"}],"claim":null,"comments":[{"at":"2026-12-26T03:19:45Z","author":"tester","deleted":false,"edited":false,"id":"046vyd5gf","index":1,"reply_to":"","text":"Next inspect A after its reference arrives. B is separate."}],"discovered":["046vyd399"],"draft":false,"holders":[],"id":"046vyd1ds","kind":"issue","labels":[],"needs":["046vyd401"],"priority":2,"schema_version":1,"state":"approved","title":"Inspect label"}
+second qew ready  => 0
+046vyd401 approved p2 issue [rank=1 order=priority direct=1 trans=1 unlocks=1 depth=1] Restore fixture
+046vyd399 approved p2 issue [rank=2 order=priority direct=0 trans=0 unlocks=0 depth=0] Other label
+second qew start 046vyd1ds  => 2
+qew: cannot start 046vyd1ds: it needs 046vyd401 completed first
+second qew plan review 046vyd401 --json  => 0
+{"schema_version": 1, "reviews": [{"label": "item", "ref": "046vyd401", "title": "Restore fixture", "terms": {"scope": "finishable", "intent": "Mismatch has been reported", "where": "Missing reference A only", "done_when": ["Reference A exists"]}, "revision": "046vyd492", "missing": [], "next": "Confirm the exclusions and test the checks against a plausible wrong result.", "counterexample": "Could a plausible wrong result pass these checks?", "conflict": false, "heads": ["046vyd492"], "alternatives": []}]}
+second qew start 046vyd401 --reviewed 046vyd492  => 0
+046vyd401 claimed by second: Restore fixture
+second qew evidence 046vyd401 --proof A --pass-check 1 'Readable file'  => 0
+046vyd401 recorded 1 check result(s)
+second qew complete 046vyd401 --no-commit 'Temporary file'  => 0
+046vyd401 completed; ready: 046vyd1ds
+second qew plan review 046vyd1ds --json  => 0
+{"schema_version": 1, "reviews": [{"label": "item", "ref": "046vyd1ds", "title": "Inspect label", "terms": {"scope": "finishable", "intent": "Mismatch has been reported", "where": "Fixture A only, excluding B", "done_when": ["Compare A with its fixture. Both say Blue."]}, "revision": "046vyd1ev", "missing": [], "next": "Confirm the exclusions and test the checks against a plausible wrong result.", "counterexample": "Could a plausible wrong result pass these checks?", "conflict": false, "heads": ["046vyd1ev"], "alternatives": []}]}
+second qew start 046vyd1ds --reviewed 046vyd1ev  => 0
+046vyd1ds claimed by second: Inspect label
+second qew evidence 046vyd1ds --proof A --pass-check 1 Blue  => 0
+046vyd1ds recorded 1 check result(s)
+second qew complete 046vyd1ds --no-commit Inspection  => 0
+046vyd1ds completed
+tester qew show 046vyd399 --json  => 0
+{"acceptance":{"amendment":null,"checks":1,"evidence_ref":null,"failed":[],"heads":["046vyd3d2"],"id":"046vyd399","last_release":null,"next_action":"Review with qew plan review 046vyd399 before claiming.","observations":[],"outstanding":[1],"pending":[],"remains":[],"revision":"046vyd3d2","scope":"finishable","terms":{"done_when":["B reads Green"],"intent":"Mismatch has been reported","scope":"finishable","where":"Fixture B only"}},"approvals":[{"actor":"tester","at":"2026-12-26T03:19:43Z","filed_by":"tester","quote":"","reason":null,"type":"approved"}],"author":"tester","claim":null,"discovered_from":"046vyd1ds","draft":false,"holders":[],"id":"046vyd399","kind":"issue","labels":[],"priority":2,"schema_version":1,"state":"approved","title":"Other label"}
+tester qew check  => 0
+ok 3 items
+completed without code: 2
+PASS 4
+TRIAL 5
+tester qew migrate-layout --to 10 --acceptance required  => 0
+schema_version 9 -> 10; evidence headers: none
+tester qew create --kind epic --title 'Reduce avoidable imports' --scope goal --goal 'Reduce command coupling' --review-point 'After the inventory'  => 0
+A approved Reduce avoidable imports
+tester qew create --title 'Verify finite inventory' --scope finishable --problem 'Mismatch has been reported' --where 'Fixture A only, excluding B' --done-when 'Compare A with its fixture. Both say Blue.' --kind epic --parent A  => 0
+B approved Verify finite inventory
+tester qew create --title 'Count A' --scope finishable --problem 'Mismatch has been reported' --where 'Fixture A only, excluding B' --done-when 'Compare A with its fixture. Both say Blue.' --parent B  => 0
+046vydfad approved Count A
+tester qew create --title 'Remaining checks' --scope finishable --problem 'Mismatch has been reported' --where 'Fixture A only, excluding B' --done-when 'Compare A with its fixture. Both say Blue.'  => 0
+046vydfbb approved Remaining checks
+tester qew plan review 046vydfbb --json  => 0
+{"schema_version": 1, "reviews": [{"label": "item", "ref": "046vydfbb", "title": "Remaining checks", "terms": {"scope": "finishable", "intent": "Mismatch has been reported", "where": "Fixture A only, excluding B", "done_when": ["Compare A with its fixture. Both say Blue."]}, "revision": "046vydfdh", "missing": [], "next": "Confirm the exclusions and test the checks against a plausible wrong result.", "counterexample": "Could a plausible wrong result pass these checks?", "conflict": false, "heads": ["046vydfdh"], "alternatives": []}]}
+tester qew start 046vydfbb --reviewed 046vydfdh  => 0
+046vydfbb claimed by tester: Remaining checks
+tester qew plan review 046vydfad --json  => 0
+{"schema_version": 1, "reviews": [{"label": "item", "ref": "046vydfad", "title": "Count A", "terms": {"scope": "finishable", "intent": "Mismatch has been reported", "where": "Fixture A only, excluding B", "done_when": ["Compare A with its fixture. Both say Blue."]}, "revision": "046vydffu", "missing": [], "next": "Confirm the exclusions and test the checks against a plausible wrong result.", "counterexample": "Could a plausible wrong result pass these checks?", "conflict": false, "heads": ["046vydffu"], "alternatives": []}]}
+tester qew start 046vydfad --reviewed 046vydffu  => 0
+046vydfad claimed by tester: Count A
+tester qew sync --all  => 0
+github-127.0.0.1:53825-acme-widgets: created 4 updated 0 unchanged 0
+tester qew pr open 046vydfbb --head trial --remains 046vydfbb --closes 046vydfad --related A  => 0
+046vydfbb pr #5 http://127.0.0.1:53825/acme/widgets/pull/5 (draft)
+tester qew evidence 046vydfad --change 034ab173f36b6d1ab95871e3154e0f1978a7488a  => 0
+046vydfad evidence git 034ab173f36b6d1ab95871e3154e0f1978a7488a
+tester qew pr merge 5 --check --ledger-only  => 2
+qew: warning: pr #5: head trial is not fetched in this checkout; evidence on the head was not checked
+qew: pr #5: cannot complete 046vydfad: record passing results on the pull request's changes with qew evidence
+tester qew evidence 046vydfad --change 034ab173f36b6d1ab95871e3154e0f1978a7488a --pass-check 1 Blue  => 0
+046vydfad recorded 1 check result(s)
+tester qew pr merge 5 --check --ledger-only  => 0
+pr #5: qew merge preflight passed (ledger-only: no forge was read, so draft, conflicts and checks are not judged); nothing was merged
+tester qew land 5 --offline --head 034ab173f36b6d1ab95871e3154e0f1978a7488a  => 0
+pr #5: completed `046vydfad` (evidence 034ab173f36b)
+pr #5: `046vydfbb` remains (note recorded)
+pr #5: `A` related (note recorded)
+tester qew show 046vydfbb --json  => 0
+{"acceptance":{"amendment":null,"checks":1,"evidence_ref":null,"failed":[],"heads":["046vydfdh"],"id":"046vydfbb","last_release":null,"next_action":"Record check 1 with qew evidence 046vydfbb.","observations":[],"outstanding":[1],"pending":[],"remains":[5],"revision":"046vydfdh","scope":"finishable","terms":{"done_when":["Compare A with its fixture. Both say Blue."],"intent":"Mismatch has been reported","scope":"finishable","where":"Fixture A only, excluding B"}},"approvals":[{"actor":"tester","at":"2026-12-26T03:19:55Z","filed_by":"tester","quote":"","reason":null,"type":"approved"}],"author":"tester","claim":{"by":"tester","kind":"compute","lane":null,"reviewed":"046vydfdh","workspace":null},"comments":[{"at":"2026-12-26T03:20:02Z","author":"tester","deleted":false,"edited":false,"id":"046vydnbo","index":1,"reply_to":"","text":"pull request #5 merged (034ab173f36b): partial delivery; this item stays open"}],"draft":false,"holders":["tester"],"id":"046vydfbb","kind":"issue","labels":[],"mirrors":[{"number":5,"target":"github-127.0.0.1:53825-acme-widgets-pr-5","url":"http://127.0.0.1:53825/acme/widgets"},{"number":4,"target":"github-127.0.0.1:53825-acme-widgets","url":"http://127.0.0.1:53825/acme/widgets"}],"owner":"tester","priority":2,"schema_version":1,"stale":false,"state":"claimed","title":"Remaining checks"}
+tester qew show 046vydfad --json  => 0
+{"acceptance":{"amendment":null,"checks":1,"evidence_ref":"046vydjc5","failed":[],"heads":["046vydffu"],"id":"046vydfad","last_release":null,"next_action":"No further work.","observations":[{"actor":"tester","change_ids":["034ab173f36b6d1ab95871e3154e0f1978a7488a"],"commits":["034ab173f36b6d1ab95871e3154e0f1978a7488a"],"evidence_ref":"046vydjc5","id":"046vydk8x","results":[{"actual":"Blue","check":1,"outcome":"pass"}],"revision":"046vydffu"}],"outstanding":[],"pending":[],"remains":[],"revision":"046vydffu","scope":"finishable","terms":{"done_when":["Compare A with its fixture. Both say Blue."],"intent":"Mismatch has been reported","scope":"finishable","where":"Fixture A only, excluding B"}},"approvals":[{"actor":"tester","at":"2026-12-26T03:19:55Z","filed_by":"tester","quote":"","reason":null,"type":"approved"}],"author":"tester","claim":{"by":"tester","kind":"compute","lane":null,"reviewed":"046vydffu","workspace":null},"completion":{"branch":"main","commits":["034ab173f36b6d1ab95871e3154e0f1978a7488a"],"evidence":["034ab173f36b6d1ab95871e3154e0f1978a7488a"]},"draft":false,"evidence":[{"change_ids":["034ab173f36b6d1ab95871e3154e0f1978a7488a"],"repo":"local:code","vcs":"git"}],"evidence_ids":["034ab173f36b6d1ab95871e3154e0f1978a7488a"],"holders":["tester"],"id":"046vydfad","kind":"issue","labels":[],"mirrors":[{"number":3,"target":"github-127.0.0.1:53825-acme-widgets","url":"http://127.0.0.1:53825/acme/widgets"}],"owner":"tester","parent":{"id":"B","state":"approved","title":"Verify finite inventory"},"priority":2,"schema_version":1,"state":"completed","title":"Count A"}
+tester qew show B --json  => 0
+{"acceptance":{"amendment":null,"checks":1,"evidence_ref":null,"failed":[],"heads":["046vyde9m"],"id":"B","last_release":null,"next_action":"Review with qew plan review B before claiming.","observations":[],"outstanding":[1],"pending":[],"remains":[],"revision":"046vyde9m","scope":"finishable","terms":{"done_when":["Compare A with its fixture. Both say Blue."],"intent":"Mismatch has been reported","scope":"finishable","where":"Fixture A only, excluding B"}},"approvals":[{"actor":"tester","at":"2026-12-26T03:19:54Z","filed_by":"tester","quote":"","reason":null,"type":"approved"}],"author":"tester","children":[{"id":"046vydfad","state":"completed","title":"Count A"}],"children_closed":0,"children_done":1,"children_drafts":0,"children_goals":0,"children_open":0,"claim":null,"completable":false,"complete_command":null,"draft":false,"holders":[],"id":"B","kind":"epic","labels":[],"mirrors":[{"number":2,"target":"github-127.0.0.1:53825-acme-widgets","url":"http://127.0.0.1:53825/acme/widgets"}],"parent":{"id":"A","state":"approved","title":"Reduce avoidable imports"},"priority":2,"schema_version":1,"state":"approved","title":"Verify finite inventory"}
+tester qew plan review B --json  => 0
+{"schema_version": 1, "reviews": [{"label": "item", "ref": "B", "title": "Verify finite inventory", "terms": {"scope": "finishable", "intent": "Mismatch has been reported", "where": "Fixture A only, excluding B", "done_when": ["Compare A with its fixture. Both say Blue."]}, "revision": "046vyde9m", "missing": [], "next": "Confirm the exclusions and test the checks against a plausible wrong result.", "counterexample": "Could a plausible wrong result pass these checks?", "conflict": false, "heads": ["046vyde9m"], "alternatives": []}]}
+tester qew start B --reviewed 046vyde9m  => 0
+B claimed by tester (1 items)
+tester qew complete B  => 2
+qew: cannot complete B: missing current passing results for checks 1. Record the actual results with qew evidence
+tester qew evidence B --proof A --pass-check 1 Blue  => 0
+B recorded 1 check result(s)
+tester qew complete B  => 0
+B completed
+tester qew show A --json  => 0
+{"acceptance":{"amendment":null,"checks":0,"evidence_ref":null,"failed":[],"heads":["046vydect"],"id":"A","last_release":null,"next_action":"Review the next decision and identify a bounded delivery.","observations":[],"outstanding":[],"pending":[],"remains":[],"revision":"046vydect","scope":"goal","terms":{"intent":"Reduce command coupling","review_point":"After the inventory","scope":"goal"}},"approvals":[{"actor":"tester","at":"2026-12-26T03:19:54Z","filed_by":"tester","quote":"","reason":null,"type":"approved"}],"author":"tester","children":[{"id":"B","state":"completed","title":"Verify finite inventory"}],"children_closed":0,"children_done":1,"children_drafts":0,"children_goals":0,"children_open":0,"claim":null,"comments":[{"at":"2026-12-26T03:20:02Z","author":"tester","deleted":false,"edited":false,"id":"046vydnd5","index":1,"reply_to":"","text":"pull request #5 merged (034ab173f36b): related"}],"completable":false,"complete_command":null,"draft":false,"holders":[],"id":"A","kind":"epic","labels":[],"mirrors":[{"number":1,"target":"github-127.0.0.1:53825-acme-widgets","url":"http://127.0.0.1:53825/acme/widgets"}],"priority":2,"schema_version":1,"state":"approved","title":"Reduce avoidable imports"}
+tester qew check  => 0
+ok 4 items
+PASS 5
