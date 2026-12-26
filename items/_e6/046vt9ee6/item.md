@@ -3,7 +3,7 @@ kind: issue
 title: Refuse uncertain plan adoption before creating a duplicate
 parent: 
 needs: 
-labels: needs:approval
+labels: 
 fields: {"plan":"python-review-7242","scope":"finishable","step":"R2"}
 owner: 
 priority: 1

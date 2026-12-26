@@ -3,7 +3,7 @@ kind: issue
 title: Reject failed commands in compact read measurements
 parent: 
 needs: 
-labels: needs:approval
+labels: 
 fields: {"plan":"python-review-7242","scope":"finishable","step":"R12"}
 owner: 
 priority: 2

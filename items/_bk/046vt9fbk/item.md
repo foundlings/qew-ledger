@@ -3,7 +3,7 @@ kind: issue
 title: Limit scoped push mirror reads to the affected items
 parent: 
 needs: 
-labels: needs:approval
+labels: 
 fields: {"plan":"python-review-7242","scope":"finishable","step":"R10"}
 owner: 
 priority: 2

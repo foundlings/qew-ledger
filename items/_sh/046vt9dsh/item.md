@@ -3,7 +3,7 @@ kind: task
 title: Pair observed results with delivery evidence
 parent: 046vt9dbg
 needs: 046vt9doo
-labels: needs:approval
+labels: 
 fields: {"plan":"agent-acceptance","scope":"finishable","step":"A4"}
 owner: 
 priority: 2

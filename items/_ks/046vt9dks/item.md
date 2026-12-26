@@ -3,7 +3,7 @@ kind: task
 title: Preserve a reviewed scope across retries and edits
 parent: 046vt9dbg
 needs: 046vt9dfb 046vt9f0o
-labels: needs:approval
+labels: 
 fields: {"plan":"agent-acceptance","scope":"finishable","step":"A2"}
 owner: 
 priority: 2

@@ -3,7 +3,7 @@ kind: issue
 title: Check the epic’s own blockers before automatic completion
 parent: 
 needs: 
-labels: needs:approval
+labels: 
 fields: {"plan":"python-review-7242","scope":"finishable","step":"R3"}
 owner: 
 priority: 1

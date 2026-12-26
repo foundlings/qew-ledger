@@ -3,7 +3,7 @@ kind: issue
 title: Compute plan readiness once across open epics
 parent: 
 needs: 
-labels: needs:approval
+labels: 
 fields: {"plan":"python-review-7242","scope":"finishable","step":"R9"}
 owner: 
 priority: 2

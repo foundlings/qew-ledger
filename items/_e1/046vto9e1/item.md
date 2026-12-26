@@ -3,7 +3,7 @@ kind: issue
 title: Release an unmirrored provisional claim while offline
 parent: 
 needs: 
-labels: needs:approval
+labels: 
 fields: {"scope":"finishable"}
 owner: 
 priority: 2

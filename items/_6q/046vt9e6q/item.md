@@ -3,7 +3,7 @@ kind: issue
 title: Stop a failed forge pull from overwriting an unseen edit
 parent: 
 needs: 
-labels: needs:approval
+labels: 
 fields: {"plan":"python-review-7242","scope":"finishable","step":"R1"}
 owner: 
 priority: 1

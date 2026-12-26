@@ -3,7 +3,7 @@ kind: issue
 title: Use PR link roles for merge reminders and stale claims
 parent: 
 needs: 
-labels: needs:approval
+labels: 
 fields: {"plan":"python-review-7242","scope":"finishable","step":"R4"}
 owner: 
 priority: 1

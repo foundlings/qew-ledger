@@ -3,7 +3,7 @@ kind: issue
 title: Measure overlap for independent targeted issue reads
 parent: 
 needs: 046vt9e6q
-labels: needs:approval
+labels: 
 fields: {"plan":"python-review-7242","scope":"finishable","step":"R11"}
 owner: 
 priority: 3

@@ -3,7 +3,7 @@ kind: issue
 title: Keep discovery links on JSON round trips and avoid repeated export sorting
 parent: 
 needs: 
-labels: needs:approval
+labels: 
 fields: {"plan":"python-review-7242","scope":"finishable","step":"R7"}
 owner: 
 priority: 2

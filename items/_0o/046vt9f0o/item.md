@@ -3,7 +3,7 @@ kind: issue
 title: Validate plan references and reserve explicit IDs before applying
 parent: 
 needs: 
-labels: needs:approval
+labels: 
 fields: {"plan":"python-review-7242","scope":"finishable","step":"R6"}
 owner: 
 priority: 2

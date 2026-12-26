@@ -3,7 +3,7 @@ kind: task
 title: Run the five acceptance scenarios with a fresh session
 parent: 046vt9dbg
 needs: 046vt9duu 046vt9e1e
-labels: needs:approval
+labels: 
 fields: {"plan":"agent-acceptance","scope":"finishable","step":"A7"}
 owner: 
 priority: 2

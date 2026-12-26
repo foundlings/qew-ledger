@@ -3,7 +3,7 @@ kind: issue
 title: Rebuild short cached edge records on a matching commit
 parent: 
 needs: 
-labels: needs:approval
+labels: 
 fields: {"plan":"python-review-7242","scope":"finishable","step":"R8"}
 owner: 
 priority: 2

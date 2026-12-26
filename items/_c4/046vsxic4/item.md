@@ -3,7 +3,7 @@ kind: issue
 title: Review Qew 7.2.42 and rehearse a bounded agent plan
 parent: 
 needs: 
-labels: needs:approval
+labels: 
 fields: {"scope":"finishable"}
 owner: 
 priority: 2

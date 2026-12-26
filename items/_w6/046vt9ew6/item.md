@@ -3,7 +3,7 @@ kind: issue
 title: Order declared landings by prerequisites and children
 parent: 
 needs: 
-labels: needs:approval
+labels: 
 fields: {"plan":"python-review-7242","scope":"finishable","step":"R5"}
 owner: 
 priority: 1

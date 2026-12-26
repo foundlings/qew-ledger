@@ -3,7 +3,7 @@ kind: task
 title: Give the next session a bounded handoff
 parent: 046vt9dbg
 needs: 046vt9dsh 046vt9etv
-labels: needs:approval
+labels: 
 fields: {"plan":"agent-acceptance","scope":"finishable","step":"A6"}
 owner: 
 priority: 2

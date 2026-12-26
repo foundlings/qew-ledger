@@ -3,7 +3,7 @@ kind: task
 title: Require the same checks at epic completion and PR landing
 parent: 046vt9dbg
 needs: 046vt9dsh 046vt9ekp 046vt9ew6
-labels: needs:approval
+labels: 
 fields: {"plan":"agent-acceptance","scope":"finishable","step":"A5"}
 owner: 
 priority: 2

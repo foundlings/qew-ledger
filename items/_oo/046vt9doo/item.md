@@ -3,7 +3,7 @@ kind: task
 title: Keep goals out of agent claims and bind starts to the reviewed revision
 parent: 046vt9dbg
 needs: 046vt9dks
-labels: needs:approval
+labels: 
 fields: {"plan":"agent-acceptance","scope":"finishable","step":"A3"}
 owner: 
 priority: 2

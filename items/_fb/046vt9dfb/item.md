@@ -3,7 +3,7 @@ kind: task
 title: Review a proposed plan before filing it
 parent: 046vt9dbg
 needs: 
-labels: needs:approval
+labels: 
 fields: {"plan":"agent-acceptance","scope":"finishable","step":"A1"}
 owner: 
 priority: 2
