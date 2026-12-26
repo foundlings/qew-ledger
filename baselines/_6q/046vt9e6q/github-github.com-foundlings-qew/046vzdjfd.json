@@ -17,11 +17,11 @@
       "8083639505"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Stop a failed forge pull from overwriting an unseen edit",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:34:44Z",
-  "synced_event": "046vyew8v",
-  "synced_hash": "e912e7ed3d86f0cb"
+  "synced_at": "2026-12-26T03:40:54Z",
+  "synced_event": "046vzcgmo",
+  "synced_hash": "ac471fcb76b319cd"
 }

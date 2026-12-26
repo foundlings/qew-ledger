@@ -5,7 +5,7 @@
       "sha": "f9d545368da4061e"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -17,11 +17,11 @@
       "8083641966"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Order declared landings by prerequisites and children",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:34:43Z",
-  "synced_event": "046vyewmk",
-  "synced_hash": "df15005374498b67"
+  "synced_at": "2026-12-26T03:40:51Z",
+  "synced_event": "046vzcfgq",
+  "synced_hash": "b9e7fd01da7604c1"
 }

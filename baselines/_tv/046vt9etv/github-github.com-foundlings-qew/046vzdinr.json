@@ -5,7 +5,7 @@
       "sha": "d1a3b22e41f94b28"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P1",
   "seen": {
@@ -17,11 +17,11 @@
       "8083641326"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Use PR link roles for merge reminders and stale claims",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:34:44Z",
-  "synced_event": "046vyewdv",
-  "synced_hash": "384123777b99ffe0"
+  "synced_at": "2026-12-26T03:40:54Z",
+  "synced_event": "046vzcgdr",
+  "synced_hash": "2aae31f960fa6af3"
 }

@@ -17,11 +17,11 @@
       "8083640003"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Refuse uncertain plan adoption before creating a duplicate",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:34:46Z",
-  "synced_event": "046vz2mik",
-  "synced_hash": "dba8791fe045caea"
+  "synced_at": "2026-12-26T03:40:54Z",
+  "synced_event": "046vzcgv2",
+  "synced_hash": "0a6901ebc07d40d5"
 }

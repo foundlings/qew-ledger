@@ -17,11 +17,11 @@
       "8083643151"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Keep discovery links on JSON round trips and avoid repeated export sorting",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:34:49Z",
-  "synced_event": "046vyewwj",
-  "synced_hash": "a79eed51183e84df"
+  "synced_at": "2026-12-26T03:40:55Z",
+  "synced_event": "046vzch62",
+  "synced_hash": "c8dad431f0996d16"
 }
