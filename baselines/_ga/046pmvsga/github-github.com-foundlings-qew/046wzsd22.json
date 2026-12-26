@@ -1,6 +1,11 @@
 {
-  "cmap": {},
-  "column": "In progress",
+  "cmap": {
+    "8096906238": {
+      "ledger": "046wzsya5",
+      "sha": "42aa9026a767c8e1"
+    }
+  },
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -8,14 +13,15 @@
     "assignees": [],
     "body": "From macos-foundlings: qew check ran 30+ min and reported 11 problems, 6 only races with writers (events/ID belongs to no item; synced_event newer than the item's newest event; pr links an item that exists). qew push refused after 586 s ('the ledger has 3 problem(s)') though the ledger was sound; push cost 586 s real, 51 s user, 14 s sys, 717 MB. Fix: look at a reported problem again before refusing (as reads do with LOOK_AGAIN), or read one commit's tree.",
     "comments": [
-      "8096866326"
+      "8096866326",
+      "8096906238"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "check and push refuse on races with concurrent writers: re-look at each reported problem (or read one commit's tree) before failing",
     "type": ""
   },
-  "synced_at": "2026-12-26T15:43:06Z",
-  "synced_event": "046wzs4f3",
-  "synced_hash": "2bc7b6acc4e8181d"
+  "synced_at": "2026-12-26T15:45:05Z",
+  "synced_event": "046wzt8ad",
+  "synced_hash": "6e770a41db725362"
 }
