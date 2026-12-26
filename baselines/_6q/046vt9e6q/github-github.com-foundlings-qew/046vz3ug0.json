@@ -1,0 +1,24 @@
+{
+  "cmap": {
+    "8083613133": {
+      "ledger": "046vyew8v",
+      "sha": "7cd32a9319871b22"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Problem\n\nA scoped GET failed with 503, then PATCH replaced the remote title and sync exited zero.\n\n## Boundary\n\ncmd_sync and pull reports, scoped and full, local HTTP fakes only. Keep independent targets running.\n\n## Done when\n\nA failed pull produces nonzero status and zero issue writes to that target. A healthy target still syncs. Retry observes the remote edit. Pin rate-limit and unsupported behavior separately.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Stop a failed forge pull from overwriting an unseen edit",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T03:34:44Z",
+  "synced_event": "046vyew8v",
+  "synced_hash": "e912e7ed3d86f0cb"
+}

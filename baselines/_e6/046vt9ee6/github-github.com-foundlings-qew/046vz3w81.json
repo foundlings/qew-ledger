@@ -1,0 +1,24 @@
+{
+  "cmap": {
+    "8083613519": {
+      "ledger": "046vyew9c",
+      "sha": "a2efb3167c2c5153"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Problem\n\nA truncated first event made the same create `--key` allocate another ID.\n\n## Boundary\n\nRead the first event in plan_apply on existing flat and sharded layouts. Do not redesign ID generation.\n\n## Done when\n\nOn schemas 7 and 9 truncate the keyed first event. Identical retry and dry run fail with its path and no writes. A valid orphan is adopted and a clean retry changes nothing.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Refuse uncertain plan adoption before creating a duplicate",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T03:34:46Z",
+  "synced_event": "046vz2mik",
+  "synced_hash": "dba8791fe045caea"
+}

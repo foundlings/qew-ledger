@@ -1,0 +1,24 @@
+{
+  "cmap": {
+    "8083613084": {
+      "ledger": "046vyewdv",
+      "sha": "d1a3b22e41f94b28"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Problem\n\nA merged remains host was told to complete its partial work while the actual closes item was done.\n\n## Boundary\n\nHook, stale readouts and progress stage. Use the existing PR lookup and keep legacy semantics.\n\n## Done when\n\nFake PR with remains host and another closes item produces zero completion hints for remains or related. Pending closes gets one correct hint. Repeat for hostless, legacy and unreachable forge.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Use PR link roles for merge reminders and stale claims",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T03:34:44Z",
+  "synced_event": "046vyewdv",
+  "synced_hash": "384123777b99ffe0"
+}

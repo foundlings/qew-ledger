@@ -1,0 +1,24 @@
+{
+  "cmap": {
+    "8083611319": {
+      "ledger": "046vyewsj",
+      "sha": "33cb8789af9e9471"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Problem\n\nA missing discovery ref gave KeyError. Explicit epic A followed by automatic allocation passed dry run then collided.\n\n## Boundary\n\nPlan parsing and ID allocation only. Preserve the ordinary ID modes and orphan adoption.\n\n## Done when\n\nUnknown @origin returns exit 2 with line and no traceback. Explicit and automatic IDs in both orders produce distinct IDs or the same pre-write refusal in preview and apply. Test counter, letters and time modes.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Validate plan references and reserve explicit IDs before applying",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T03:34:38Z",
+  "synced_event": "046vz2mb6",
+  "synced_hash": "c119bcd9ac008d3f"
+}

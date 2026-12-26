@@ -1,0 +1,24 @@
+{
+  "cmap": {
+    "8083611520": {
+      "ledger": "046vyewax",
+      "sha": "7d146ddc119d1f51"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Problem\n\nFinishing the only child completed an epic that still had an unmet need. Show and plan status then disagreed.\n\n## Boundary\n\nShare one epic decision across completion and advice. Preserve intentional explicit claims, distinguish closed from delivered.\n\n## Done when\n\nUnmet or gated parents stay open after child finish. A normal eligible cascade finishes once. Show and plan status agree for draft, held, closed-only, already finished and mixed children. Retest pinned hints.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Check the epic\u2019s own blockers before automatic completion",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T03:34:38Z",
+  "synced_event": "046vyewax",
+  "synced_hash": "e7e3710c69addaf3"
+}

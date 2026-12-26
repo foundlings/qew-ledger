@@ -1,0 +1,24 @@
+{
+  "cmap": {
+    "8083612880": {
+      "ledger": "046vyewmk",
+      "sha": "f9d545368da4061e"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "priority": "P1",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Problem\n\nClosing a dependency and its dependent can leave the latter pending solely due to ID order. Preflight also accepts a closed need.\n\n## Boundary\n\nSchema 9 ledger-only preflight and landing of the declared union. No branch rewrites or forge merge policy change.\n\n## Done when\n\nBoth ID orders and a cross-PR need finish in one pass. A closed external need fails preflight. A cycle in required finish order gets a named refusal. Repeating land adds no duplicate completion.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Order declared landings by prerequisites and children",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T03:34:43Z",
+  "synced_event": "046vyewmk",
+  "synced_hash": "df15005374498b67"
+}
