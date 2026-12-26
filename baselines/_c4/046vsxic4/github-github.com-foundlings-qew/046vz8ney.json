@@ -13,20 +13,25 @@
       "sha": "191f3d2b81ed7265"
     }
   },
-  "column": "In progress",
+  "column": "In review",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "## Where\n\nQew at 6205cbf6. Exclude implementation, production configuration, publishing and unrelated queue maintenance.\n\n## Problem\n\nA ready item can leave an agent guessing what to deliver and when to stop. Review the tracked Python at 6205cbf6 for cleanup and concurrency opportunities.\n\n## Done when\n\nAccount for all tracked Python files. Record ranked findings with checks and exclusions. File a gated plan in Qew, exercise intake through completion offline, and record a counterexample and handoff in docs/plans.",
-    "comments": [],
+    "comments": [
+      "8083611518",
+      "8083611749",
+      "8083611964",
+      "8083635195"
+    ],
     "labels": [],
     "open": true,
     "title": "Review Qew 7.2.42 and rehearse a bounded agent plan",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:34:38Z",
-  "synced_event": "046vynv4k",
-  "synced_hash": "de452b0a23aeb0f8"
+  "synced_at": "2026-12-26T03:37:35Z",
+  "synced_event": "046vz65aa",
+  "synced_hash": "063146619e76f904"
 }
