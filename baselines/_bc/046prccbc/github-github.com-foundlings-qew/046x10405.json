@@ -7,6 +7,10 @@
     "8096966039": {
       "ledger": "046wzz6gz",
       "sha": "47814e9a45e91920"
+    },
+    "8097380450": {
+      "ledger": "046x0zxch",
+      "sha": "0e4cc68a54144a56"
     }
   },
   "column": "Done",
@@ -27,6 +31,6 @@
     "type": ""
   },
   "synced_at": "2026-12-26T15:47:19Z",
-  "synced_event": "046wzzg53",
+  "synced_event": "046x0zxch",
   "synced_hash": "724adf8318cff32c"
 }
