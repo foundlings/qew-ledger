@@ -1,0 +1,25 @@
+{
+  "cmap": {
+    "8083626309": {
+      "ledger": "046vyeyt2",
+      "sha": "7c0521123ad9c6a0"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "parent_number": 766,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Problem\n\nA landed revision cannot establish which acceptance checks passed.\n\n## Boundary\n\nRecord observations and enforce them on direct, batch, delivered and quoted completion. Preserve ordinary evidence and supported non-code outcomes.\n\n## Done when\n\nTwo checks need two current results. Reopen, amendment, retraction and rewritten proof invalidate stale results. Missing proof or one failed check leaves work open. A valid manual check and code case each finish exactly once.\n\nSee docs/plans/agent-acceptance.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Pair observed results with delivery evidence",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T03:35:28Z",
+  "synced_event": "046vyeyt2",
+  "synced_hash": "9aa0cf36799888fd"
+}

@@ -1,0 +1,25 @@
+{
+  "cmap": {
+    "8083618253": {
+      "ledger": "046vyexv3",
+      "sha": "9423f997004158e7"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "parent_number": 766,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Problem\n\nAn empty Done when heading passes triage. A file rejects done_when while companion flags can be ignored.\n\n## Boundary\n\nRead-only plan review and common validation of proposed entries. No new on-disk state.\n\n## Done when\n\nRun the intake matrix in Phase 1 against direct input and JSON. Report each missing fact by row, accept count and manual examples, refuse mixed sources, and leave all ledger files untouched.\n\nSee docs/plans/agent-acceptance.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Review a proposed plan before filing it",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T03:35:03Z",
+  "synced_event": "046vyexv3",
+  "synced_hash": "f0e84894cf404d99"
+}

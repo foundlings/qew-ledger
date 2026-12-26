@@ -1,0 +1,25 @@
+{
+  "cmap": {
+    "8083623817": {
+      "ledger": "046vyeykb",
+      "sha": "b11cdbaf46cdf678"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "parent_number": 766,
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Problem\n\nA ready row and a direct start can disagree. Bulk and automatic claims can bypass review.\n\n## Boundary\n\nNew opted-in work across readiness and every claim entry point. Existing claim arbitration and staged needs stay intact.\n\n## Done when\n\nThe Phase 3 matrix agrees across ready, prime, board and claim paths. Stale review, goal and missing checks cause zero claim or forge writes. Valid starts record the revision.\n\nSee docs/plans/agent-acceptance.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Keep goals out of agent claims and bind starts to the reviewed revision",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T03:35:20Z",
+  "synced_event": "046vyeykb",
+  "synced_hash": "9e1d0891f3326409"
+}
