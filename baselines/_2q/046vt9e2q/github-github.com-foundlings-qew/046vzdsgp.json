@@ -5,8 +5,11 @@
       "sha": "83fab689230ea7d8"
     }
   },
-  "column": "In progress",
-  "linked": [],
+  "column": "Done",
+  "linked": [
+    "046vt9duu",
+    "046vt9e1e"
+  ],
   "parent_number": 766,
   "priority": "P2",
   "seen": {
@@ -18,11 +21,11 @@
       "8083638951"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Run the five acceptance scenarios with a fresh session",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:35:51Z",
-  "synced_event": "046vynq21",
-  "synced_hash": "29c9190cf50df2c5"
+  "synced_at": "2026-12-26T03:42:13Z",
+  "synced_event": "046vzcr3q",
+  "synced_hash": "fcb3c2a9a1d766f0"
 }

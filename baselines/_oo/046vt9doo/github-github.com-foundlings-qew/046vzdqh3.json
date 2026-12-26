@@ -20,11 +20,11 @@
       "8083636806"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Keep goals out of agent claims and bind starts to the reviewed revision",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:35:20Z",
-  "synced_event": "046vyeykb",
-  "synced_hash": "9e1d0891f3326409"
+  "synced_at": "2026-12-26T03:42:08Z",
+  "synced_event": "046vzcoar",
+  "synced_hash": "69fbe3d281e348ed"
 }

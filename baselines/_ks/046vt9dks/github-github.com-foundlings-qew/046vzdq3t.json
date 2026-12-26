@@ -21,11 +21,11 @@
       "8083636259"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Preserve a reviewed scope across retries and edits",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:35:10Z",
-  "synced_event": "046vyeyez",
-  "synced_hash": "8912f8fe00645500"
+  "synced_at": "2026-12-26T03:42:06Z",
+  "synced_event": "046vzcm0d",
+  "synced_hash": "ff8fc732ffdd76af"
 }

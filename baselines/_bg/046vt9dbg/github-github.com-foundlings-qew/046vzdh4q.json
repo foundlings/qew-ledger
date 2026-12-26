@@ -17,7 +17,8 @@
     "assignees": [],
     "body": "## Goal\n\nAgents can cite a landed change without checking the original promise. Keep broad goals out of execution and make each delivery testable before the claim.\n\n## Boundary\n\nDirection for one opt-in pilot in disposable ledgers. No change to live defaults, no execution of stored instructions.\n\n## Review point\n\nRead the A7 trial report. Decide whether to keep, revise or retire the workflow. Children finishing alone do not establish this goal.\n\nSee docs/plans/agent-acceptance.md. Review the pilot before expanding it.",
     "comments": [
-      "8083611502"
+      "8083611502",
+      "8083714416"
     ],
     "labels": [],
     "open": true,

@@ -22,11 +22,11 @@
       "8083637885"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Require the same checks at epic completion and PR landing",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:35:39Z",
-  "synced_event": "046vyez12",
-  "synced_hash": "254ad89044a4e330"
+  "synced_at": "2026-12-26T03:42:11Z",
+  "synced_event": "046vzcpoa",
+  "synced_hash": "d8216ad25aec88e6"
 }
