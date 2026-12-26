@@ -28,5 +28,6 @@
   "kind": "pr",
   "number": 787,
   "opener": "887",
+  "pr_title": "Add reviewable work and delivery checks, protect sync and improve planning performance",
   "url": "https://github.com/foundlings/qew"
 }
