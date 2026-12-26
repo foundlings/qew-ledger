@@ -5,7 +5,7 @@
       "sha": "80ea9de2ff844deb"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8083646951"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Release an unmirrored provisional claim while offline",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:34:56Z",
-  "synced_event": "046vyexpk",
-  "synced_hash": "6f6bfaa3f8d64023"
+  "synced_at": "2026-12-26T03:41:01Z",
+  "synced_event": "046vzcj6c",
+  "synced_hash": "19a3fb5d1772a079"
 }
