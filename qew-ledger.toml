@@ -1,3 +1,4 @@
+acceptance = "advisory"
 name = "qew-ledger"
-schema_version = 9
+schema_version = 10
 id_mode = "base35-time"  # explicit: every kind; or "letters" / "counter", or a table: [id_mode] epic = "letters"
