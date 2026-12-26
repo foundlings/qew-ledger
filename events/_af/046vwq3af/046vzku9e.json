@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-26T03:44:39Z", "branch": "main", "commits": ["da05c4a4b346c62f1958bea4e6815966334004e2"], "evidence": ["zzntuvuxrsvkltxzkzykkovuruloysvl"], "reason": "Release tag and main agree, local install verified and macos-foundlings acknowledged the tmux handoff.", "type": "completed"}
