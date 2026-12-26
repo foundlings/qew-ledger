@@ -7,9 +7,13 @@
     "8083714416": {
       "ledger": "046vzbc50",
       "sha": "f446b8682722373c"
+    },
+    "8083796509": {
+      "ledger": "046vzncgs",
+      "sha": "d11b8b8ecc7c9e26"
     }
   },
-  "column": "Gated",
+  "column": "Backlog",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -27,5 +31,5 @@
   },
   "synced_at": "2026-12-26T03:34:38Z",
   "synced_event": "046vzbc50",
-  "synced_hash": "964fb82eca1b912d"
+  "synced_hash": ""
 }
