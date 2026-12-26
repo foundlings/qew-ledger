@@ -1,0 +1,24 @@
+{
+  "cmap": {
+    "8083614717": {
+      "ledger": "046vyex9s",
+      "sha": "ad5162e370b4fd50"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Problem\n\n50 epics with one child each caused 5000 eligibility checks.\n\n## Boundary\n\ncmd_plan status and common readiness data only. Preserve ordering semantics and loud failures.\n\n## Done when\n\nAt 50 epics and 50 children use at most 100 eligibility calls and one children map in status. Golden counts and tie order match. Dangling needs still fail before output.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Compute plan readiness once across open epics",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T03:34:50Z",
+  "synced_event": "046vyex9s",
+  "synced_hash": "28d329e67dafc303"
+}

@@ -1,0 +1,24 @@
+{
+  "cmap": {
+    "8083615935": {
+      "ledger": "046vyexkf",
+      "sha": "4012a12e04de8bd6"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Problem\n\nmeasure_reads treats a failed command with empty stdout as zero bytes and can reward it.\n\n## Boundary\n\nExisting read-size script and walk only. Do not raise size budgets.\n\n## Done when\n\nInject one failed read and a failed fixture start. Both `--check` and `--record` fail before replacing the reference file. Successful fixture still passes and reports four nonempty valid answers.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Reject failed commands in compact read measurements",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T03:34:54Z",
+  "synced_event": "046vyexkf",
+  "synced_hash": "9ee2640a27d913c5"
+}

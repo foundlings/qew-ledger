@@ -1,0 +1,24 @@
+{
+  "cmap": {
+    "8083616716": {
+      "ledger": "046vyey1z",
+      "sha": "869fec9f0c36950f"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Where\n\nCallers of ledger_for and the plan input cycle. No new packages or public CLI changes.\n\n## Problem\n\nImporting item commands for access to the ledger couples 41 modules to the item implementation.\n\n## Done when\n\nAll ledger_for callers take the factory beside open_ledger. cmd_items and plan_apply no longer import each other. Existing startup, replication and CLI walks still pass including auto_commit false.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Decouple ledger construction from item commands",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T03:34:57Z",
+  "synced_event": "046vyey1z",
+  "synced_hash": "49bf7ffb80912b54"
+}

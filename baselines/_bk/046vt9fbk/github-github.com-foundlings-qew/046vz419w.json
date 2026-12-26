@@ -1,0 +1,24 @@
+{
+  "cmap": {
+    "8083615019": {
+      "ledger": "046vyexgm",
+      "sha": "80d37ec55325f33f"
+    }
+  },
+  "column": "In progress",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "## Problem\n\nOne selected item out of 100 caused sync_target to load mirrors for all 100.\n\n## Boundary\n\nPush selection and number lookup after the structural check. Keep dependencies, parents, stale links, aliases and selection rules.\n\n## Done when\n\nA one-item push among 100 independent items loads no unrelated mirrors inside sync_target. Compare the resulting links and cards to full sync on a second graph with a removed need, parent and dependent.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Limit scoped push mirror reads to the affected items",
+    "type": ""
+  },
+  "synced_at": "2026-12-26T03:34:51Z",
+  "synced_event": "046vz2miw",
+  "synced_hash": "21e82bf7bd076ddc"
+}
