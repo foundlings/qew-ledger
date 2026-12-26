@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-26T16:07:52Z", "author": "887", "text": "Owner, 2026-12-27: deferred_push stays off by default after all. The slow write path was fixed by other means (faster jj commit and lock handling), so the durability trade is not needed. Fleets opt in with [replication] deferred_push = true. No change shipped.", "type": "commented"}
