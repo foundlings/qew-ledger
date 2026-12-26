@@ -13,7 +13,10 @@
     "assignee": "",
     "assignees": [],
     "body": "## Problem\n\nA Markdown body can change after planning. Readers need one durable revision to cite.\n\n## Boundary\n\nOpt-in event storage, validation, folding, transfer and explicit amendment only. No automatic migration.\n\n## Done when\n\nRound-trip goal, finishable and exception on all three kinds. Replaying a plan creates zero new events. Concurrent amendments produce a visible conflict and resolution. Legacy fixture bytes stay unchanged.\n\nSee docs/plans/agent-acceptance.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
-    "comments": [],
+    "comments": [
+      "8083621419",
+      "8083636259"
+    ],
     "labels": [],
     "open": true,
     "title": "Preserve a reviewed scope across retries and edits",

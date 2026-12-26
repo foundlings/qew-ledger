@@ -12,7 +12,10 @@
     "assignee": "",
     "assignees": [],
     "body": "## Problem\n\n50 epics with one child each caused 5000 eligibility checks.\n\n## Boundary\n\ncmd_plan status and common readiness data only. Preserve ordering semantics and loud failures.\n\n## Done when\n\nAt 50 epics and 50 children use at most 100 eligibility calls and one children map in status. Golden counts and tie order match. Dangling needs still fail before output.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
-    "comments": [],
+    "comments": [
+      "8083614717",
+      "8083644464"
+    ],
     "labels": [],
     "open": true,
     "title": "Compute plan readiness once across open epics",

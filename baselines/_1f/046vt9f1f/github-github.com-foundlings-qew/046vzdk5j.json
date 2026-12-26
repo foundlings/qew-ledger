@@ -12,7 +12,10 @@
     "assignee": "",
     "assignees": [],
     "body": "## Problem\n\nJSON export dropped discovered_from. Ordering 100 independent items evaluated 5050 sort keys.\n\n## Boundary\n\ncmd_transfer JSON ordering and optional origin only. Preserve the Markdown format and mixed-edge tie rule.\n\n## Done when\n\nExport then recreate in a fresh ledger and compare origin plus order. Preserve rows without origin, mixed cycles and tie order. At 1000 independent items make at most 3000 sort-key calls inside as_specs.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
-    "comments": [],
+    "comments": [
+      "8083614352",
+      "8083643151"
+    ],
     "labels": [],
     "open": true,
     "title": "Keep discovery links on JSON round trips and avoid repeated export sorting",

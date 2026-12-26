@@ -13,7 +13,10 @@
     "assignee": "",
     "assignees": [],
     "body": "## Problem\n\nAn automatic finish can skip a parent condition or partial PR role.\n\n## Boundary\n\nWire the existing completion decision to the automatic paths. No change to forge merge strategy.\n\n## Done when\n\nExercise Phase 5 with an unclaimed goal, finite epic, mixed children and schema 9 closes/remains/related. Only verified deliveries finish. A missed result after merge stays pending, retry records one completion.\n\nSee docs/plans/agent-acceptance.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
-    "comments": [],
+    "comments": [
+      "8083630084",
+      "8083637885"
+    ],
     "labels": [],
     "open": true,
     "title": "Require the same checks at epic completion and PR landing",

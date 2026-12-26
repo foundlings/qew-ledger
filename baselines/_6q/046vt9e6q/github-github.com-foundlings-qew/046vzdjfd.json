@@ -12,7 +12,10 @@
     "assignee": "",
     "assignees": [],
     "body": "## Problem\n\nA scoped GET failed with 503, then PATCH replaced the remote title and sync exited zero.\n\n## Boundary\n\ncmd_sync and pull reports, scoped and full, local HTTP fakes only. Keep independent targets running.\n\n## Done when\n\nA failed pull produces nonzero status and zero issue writes to that target. A healthy target still syncs. Retry observes the remote edit. Pin rate-limit and unsupported behavior separately.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
-    "comments": [],
+    "comments": [
+      "8083613133",
+      "8083639505"
+    ],
     "labels": [],
     "open": true,
     "title": "Stop a failed forge pull from overwriting an unseen edit",

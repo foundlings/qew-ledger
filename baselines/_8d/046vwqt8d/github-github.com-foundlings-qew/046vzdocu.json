@@ -12,7 +12,10 @@
     "assignee": "",
     "assignees": [],
     "body": "## Where\n\nCallers of ledger_for and the plan input cycle. No new packages or public CLI changes.\n\n## Problem\n\nImporting item commands for access to the ledger couples 41 modules to the item implementation.\n\n## Done when\n\nAll ledger_for callers take the factory beside open_ledger. cmd_items and plan_apply no longer import each other. Existing startup, replication and CLI walks still pass including auto_commit false.",
-    "comments": [],
+    "comments": [
+      "8083616716",
+      "8083648178"
+    ],
     "labels": [],
     "open": true,
     "title": "Decouple ledger construction from item commands",

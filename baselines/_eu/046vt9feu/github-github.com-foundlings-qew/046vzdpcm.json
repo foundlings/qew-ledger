@@ -12,7 +12,10 @@
     "assignee": "",
     "assignees": [],
     "body": "## Problem\n\npull_items serializes independent HTTP reads. A fresh pool could make rate limits or partial failures worse.\n\n## Boundary\n\nOne controlled experiment with local HTTP fixtures, concurrency 1 and 4. No default change or parallel ledger writes.\n\n## Done when\n\nRecord five paired timings for 1 and 32 issues plus calls, peak overlap, event order, 404, 503 and rate-stop outcomes. Report adopt or reject against the thresholds in the review. A negative result finishes the experiment.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
-    "comments": [],
+    "comments": [
+      "8083618814",
+      "8083645725"
+    ],
     "labels": [],
     "open": true,
     "title": "Measure overlap for independent targeted issue reads",

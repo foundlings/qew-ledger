@@ -13,7 +13,10 @@
     "assignee": "",
     "assignees": [],
     "body": "## Problem\n\nA checklist can look complete without changing how an agent works.\n\n## Boundary\n\nFive offline scenarios in the plan. No production rollout.\n\n## Done when\n\nPublish one table with expected vs observed outcomes, commands and change IDs for all five. Run the full gate. Record failures as separate items and give a go or hold recommendation even on failure.\n\nSee docs/plans/agent-acceptance.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
-    "comments": [],
+    "comments": [
+      "8083633021",
+      "8083638951"
+    ],
     "labels": [],
     "open": true,
     "title": "Run the five acceptance scenarios with a fresh session",

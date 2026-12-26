@@ -12,7 +12,10 @@
     "assignee": "",
     "assignees": [],
     "body": "## Problem\n\nClosing a dependency and its dependent can leave the latter pending solely due to ID order. Preflight also accepts a closed need.\n\n## Boundary\n\nSchema 9 ledger-only preflight and landing of the declared union. No branch rewrites or forge merge policy change.\n\n## Done when\n\nBoth ID orders and a cross-PR need finish in one pass. A closed external need fails preflight. A cycle in required finish order gets a named refusal. Repeating land adds no duplicate completion.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
-    "comments": [],
+    "comments": [
+      "8083612880",
+      "8083641966"
+    ],
     "labels": [],
     "open": true,
     "title": "Order declared landings by prerequisites and children",

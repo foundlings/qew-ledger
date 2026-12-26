@@ -12,7 +12,10 @@
     "assignee": "",
     "assignees": [],
     "body": "## Problem\n\nmeasure_reads treats a failed command with empty stdout as zero bytes and can reward it.\n\n## Boundary\n\nExisting read-size script and walk only. Do not raise size budgets.\n\n## Done when\n\nInject one failed read and a failed fixture start. Both `--check` and `--record` fail before replacing the reference file. Successful fixture still passes and reports four nonempty valid answers.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
-    "comments": [],
+    "comments": [
+      "8083615935",
+      "8083646314"
+    ],
     "labels": [],
     "open": true,
     "title": "Reject failed commands in compact read measurements",

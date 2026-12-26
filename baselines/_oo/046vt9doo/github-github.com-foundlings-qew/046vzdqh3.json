@@ -13,7 +13,10 @@
     "assignee": "",
     "assignees": [],
     "body": "## Problem\n\nA ready row and a direct start can disagree. Bulk and automatic claims can bypass review.\n\n## Boundary\n\nNew opted-in work across readiness and every claim entry point. Existing claim arbitration and staged needs stay intact.\n\n## Done when\n\nThe Phase 3 matrix agrees across ready, prime, board and claim paths. Stale review, goal and missing checks cause zero claim or forge writes. Valid starts record the revision.\n\nSee docs/plans/agent-acceptance.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
-    "comments": [],
+    "comments": [
+      "8083623817",
+      "8083636806"
+    ],
     "labels": [],
     "open": true,
     "title": "Keep goals out of agent claims and bind starts to the reviewed revision",

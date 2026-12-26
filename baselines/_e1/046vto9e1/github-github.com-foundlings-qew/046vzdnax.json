@@ -12,7 +12,10 @@
     "assignee": "",
     "assignees": [],
     "body": "## Where\n\nOnly the current holder of a never-posted, unsettled provisional claim with a configured primary and no mirror. Exclude confirmed claims, uncertain writes and other owners.\n\n## Problem\n\nAfter start --offline on a new item, release refuses because there is no primary issue. The agent cannot give up the local claim without publishing the item.\n\n## Done when\n\nIn a command walk with a local fake primary, start offline, release with a reason, and retry. Observe zero primary requests, one release event and no owner. Sync afterwards must not revive the claim. Confirm that confirmed claims still require a primary release and that another actor cannot release without force.",
-    "comments": [],
+    "comments": [
+      "8083616298",
+      "8083646951"
+    ],
     "labels": [],
     "open": true,
     "title": "Release an unmirrored provisional claim while offline",

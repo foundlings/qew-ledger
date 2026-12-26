@@ -12,7 +12,10 @@
     "assignee": "",
     "assignees": [],
     "body": "## Problem\n\nSearch raised IndexError on a valid cache document with one empty record at the current commit.\n\n## Boundary\n\nledger_index commit reuse only. Keep authoritative input errors loud.\n\n## Done when\n\nReplace one warm record with each of [], [0], [0,0]. Search returns the same IDs as a rebuild and repairs the cache. Malformed source still fails. The healthy head path retains its read budget.\n\nSee docs/plans/python-review-7242.md. Use separate failing and passing changes for behavior. Record the observed result alongside the change IDs. File unrelated discoveries separately.",
-    "comments": [],
+    "comments": [
+      "8083614639",
+      "8083643825"
+    ],
     "labels": [],
     "open": true,
     "title": "Rebuild short cached edge records on a matching commit",
