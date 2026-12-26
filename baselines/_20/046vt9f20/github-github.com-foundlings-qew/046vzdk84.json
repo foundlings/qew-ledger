@@ -5,7 +5,7 @@
       "sha": "598c2956c1a4d158"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8083643825"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Rebuild short cached edge records on a matching commit",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:34:50Z",
-  "synced_event": "046vz2mj0",
-  "synced_hash": "aa31188c4fc32e63"
+  "synced_at": "2026-12-26T03:40:57Z",
+  "synced_event": "046vzch6r",
+  "synced_hash": "be1d554df75d5ccc"
 }

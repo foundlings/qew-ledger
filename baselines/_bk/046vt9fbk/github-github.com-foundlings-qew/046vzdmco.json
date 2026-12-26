@@ -5,7 +5,7 @@
       "sha": "80d37ec55325f33f"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8083645005"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Limit scoped push mirror reads to the affected items",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:34:51Z",
-  "synced_event": "046vz2miw",
-  "synced_hash": "21e82bf7bd076ddc"
+  "synced_at": "2026-12-26T03:40:58Z",
+  "synced_event": "046vzci1q",
+  "synced_hash": "5417f12029759569"
 }

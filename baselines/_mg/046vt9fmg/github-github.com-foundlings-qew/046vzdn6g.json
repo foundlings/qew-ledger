@@ -5,7 +5,7 @@
       "sha": "4012a12e04de8bd6"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8083646314"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Reject failed commands in compact read measurements",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:34:54Z",
-  "synced_event": "046vyexkf",
-  "synced_hash": "9ee2640a27d913c5"
+  "synced_at": "2026-12-26T03:40:58Z",
+  "synced_event": "046vzcigw",
+  "synced_hash": "9e3623b179746af4"
 }
