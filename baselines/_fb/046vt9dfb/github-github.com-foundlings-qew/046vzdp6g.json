@@ -5,7 +5,7 @@
       "sha": "9423f997004158e7"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "parent_number": 766,
   "priority": "P2",
@@ -18,11 +18,11 @@
       "8083635736"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Review a proposed plan before filing it",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:35:03Z",
-  "synced_event": "046vyexv3",
-  "synced_hash": "f0e84894cf404d99"
+  "synced_at": "2026-12-26T03:41:06Z",
+  "synced_event": "046vzce4g",
+  "synced_hash": "f566de715035c3b8"
 }

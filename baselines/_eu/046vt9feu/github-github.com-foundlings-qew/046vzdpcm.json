@@ -5,8 +5,10 @@
       "sha": "496b57ee6d7e7e37"
     }
   },
-  "column": "In progress",
-  "linked": [],
+  "column": "Done",
+  "linked": [
+    "046vt9e6q"
+  ],
   "priority": "P3",
   "seen": {
     "assignee": "",

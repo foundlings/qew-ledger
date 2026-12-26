@@ -5,7 +5,7 @@
       "sha": "869fec9f0c36950f"
     }
   },
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -17,11 +17,11 @@
       "8083648178"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Decouple ledger construction from item commands",
     "type": ""
   },
-  "synced_at": "2026-12-26T03:34:57Z",
-  "synced_event": "046vyey1z",
-  "synced_hash": "49bf7ffb80912b54"
+  "synced_at": "2026-12-26T03:41:01Z",
+  "synced_event": "046vzckbf",
+  "synced_hash": "5d202872a7f99d3c"
 }

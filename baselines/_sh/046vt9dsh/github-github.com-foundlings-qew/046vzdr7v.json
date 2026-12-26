@@ -5,8 +5,10 @@
       "sha": "7c0521123ad9c6a0"
     }
   },
-  "column": "In progress",
-  "linked": [],
+  "column": "Done",
+  "linked": [
+    "046vt9doo"
+  ],
   "parent_number": 766,
   "priority": "P2",
   "seen": {
