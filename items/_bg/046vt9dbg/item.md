@@ -3,7 +3,7 @@ kind: epic
 title: Give agents a stopping point they can verify across sessions
 parent: 
 needs: 
-labels: gated
+labels: 
 fields: {"plan":"agent-acceptance","scope":"goal","step":"A0"}
 owner: 
 priority: 2
