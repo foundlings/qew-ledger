@@ -3,6 +3,10 @@
     "7960568709": {
       "ledger": "046p2ficy",
       "sha": "fb30abadf7ad5eda"
+    },
+    "8096974778": {
+      "ledger": "046wzzt9v",
+      "sha": "ebbd42f81989e767"
     }
   },
   "column": "Ready",
@@ -21,6 +25,6 @@
     "type": ""
   },
   "synced_at": "2026-12-18T03:09:33Z",
-  "synced_event": "046p2ficy",
+  "synced_event": "046wzzt9v",
   "synced_hash": "15ca2d497ce54acc"
 }
