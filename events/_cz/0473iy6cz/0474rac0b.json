@@ -1,0 +1,1 @@
+{"actor": "887", "at": "2026-12-30T12:06:27Z", "author": "887", "text": "Fixed: a pull never imports a retired twin; sync and push no longer refuse for a mirror ahead of its events and check names qew sync. Not found: what wrote the baseline ahead in the first place; the report's snapshot is not reproducible from the ledger alone.", "type": "commented"}
