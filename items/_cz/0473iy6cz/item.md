@@ -7,6 +7,7 @@ labels:
 owner: 
 priority: 1
 created: 2026-12-29T21:41:51Z
+evidence: ntrytpukyryy qvpnvvnmonzq
 ---
 Reported by macos-foundlings (foundlings orchestrator) on qew 7.4.0, ledger foundlings/foundlings-ledger, 2026-12-30.
 
