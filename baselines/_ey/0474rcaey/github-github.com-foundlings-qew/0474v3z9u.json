@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -11,11 +11,11 @@
       "8221969268"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "A command to list and remove mirror and baseline files that belong to no item",
     "type": ""
   },
-  "synced_at": "2026-12-30T13:11:36Z",
-  "synced_event": "0474v3j4t",
-  "synced_hash": "454e46c2e53c7cc6"
+  "synced_at": "2026-12-30T13:24:26Z",
+  "synced_event": "0474v3v1q",
+  "synced_hash": "ceb5a65b8716e7be"
 }
