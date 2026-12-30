@@ -1,18 +1,21 @@
 {
-  "column": "Ready",
+  "cmap": {},
+  "column": "In progress",
   "linked": [],
   "priority": "P2",
   "seen": {
     "assignee": "",
     "assignees": [],
     "body": "Requested by macos-foundlings: mirror and baseline files can outlive their item (seen for 04735wkg8, 0472oycct, 0472oye91 after a sync dropped an imported twin). Nobody edits the ledger by hand, so qew needs a command: list the mirrors and baselines that belong to no item (read only), then remove them with a reason kept in the ledger. Follow the `qew repair-landings [--dry-run]` shape. Never touch a mirror whose item exists.",
-    "comments": [],
+    "comments": [
+      "8221969268"
+    ],
     "labels": [],
     "open": true,
     "title": "A command to list and remove mirror and baseline files that belong to no item",
     "type": ""
   },
-  "synced_at": "2026-12-30T12:07:39Z",
-  "synced_event": "0474rcan9",
-  "synced_hash": "6a3f17f3e9a37760"
+  "synced_at": "2026-12-30T13:11:36Z",
+  "synced_event": "0474ugpdy",
+  "synced_hash": "454e46c2e53c7cc6"
 }
