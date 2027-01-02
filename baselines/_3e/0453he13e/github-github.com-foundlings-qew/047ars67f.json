@@ -19,6 +19,10 @@
     "7168438917": {
       "ledger": "0454m8r1e",
       "sha": "18ddec0e3dd5d9e7"
+    },
+    "8306052804": {
+      "ledger": "047arrxju",
+      "sha": "478bb90b65c98a2a"
     }
   },
   "column": "Done",
@@ -42,6 +46,6 @@
     "type": ""
   },
   "synced_at": "2026-12-22T17:45:35Z",
-  "synced_event": "046p3mtcm",
+  "synced_event": "047arrxju",
   "synced_hash": "9bd1fbbc333051c8"
 }
