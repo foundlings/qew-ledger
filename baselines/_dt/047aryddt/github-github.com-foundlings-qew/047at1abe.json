@@ -1,6 +1,6 @@
 {
   "cmap": {},
-  "column": "In progress",
+  "column": "Done",
   "linked": [],
   "priority": "P2",
   "seen": {
@@ -11,11 +11,11 @@
       "8306116643"
     ],
     "labels": [],
-    "open": true,
+    "open": false,
     "title": "Advise acceptance agreements: upgrade nudge for schema 9, warning for open items without one, opt-out setting",
     "type": ""
   },
-  "synced_at": "2027-01-02T11:47:40Z",
-  "synced_event": "047at105s",
-  "synced_hash": "1993000a09c3515f"
+  "synced_at": "2027-01-02T12:09:31Z",
+  "synced_event": "047at17bk",
+  "synced_hash": "57fee1ec7db3b86f"
 }
