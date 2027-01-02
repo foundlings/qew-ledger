@@ -1,0 +1,18 @@
+{
+  "column": "Ready",
+  "linked": [],
+  "priority": "P2",
+  "seen": {
+    "assignee": "",
+    "assignees": [],
+    "body": "",
+    "comments": [],
+    "labels": [],
+    "open": true,
+    "title": "Advise acceptance agreements: upgrade nudge for schema 9, warning for open items without one, opt-out setting",
+    "type": ""
+  },
+  "synced_at": "2027-01-02T11:47:27Z",
+  "synced_event": "047arydj2",
+  "synced_hash": "3e25b84a7ed83ac9"
+}
